@@ -2,7 +2,7 @@
   "name": "piano_transcription_inference",
   "package": "piano-transcription-inference",
   "version": "1.0.0",
-  "title": "مكتبة piano_transcription_inference — مكتبة piano_transcription_inference للغة APL للغة APL",
+  "title": "مكتبة piano_transcription_inference للغة APL",
   "description": "مكتبة piano_transcription_inference للغة APL. كلمات عربية للغة APL تلف حزمة piano_transcription_inference.",
   "entry": "piano_transcription_inference_funcs.py",
   "license": "PSF-2.0",
